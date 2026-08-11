@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Home Page</h2>
+
+        <h3>Welcome!</h3>
+
+        <p>You have successfully logged in.</p>
+
+        <br>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </div>
+
+    <script>
+
+        const logoutBtn = document.getElementById("logoutBtn");
+
+        logoutBtn.addEventListener("click", () => {
+
+            window.location.href = "login.html";
+
+        });
+
+    </script>
+
+</body>
+</html>
